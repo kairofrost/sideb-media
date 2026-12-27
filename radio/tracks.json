@@ -1,0 +1,141 @@
+{
+ "station": "Side B Radio",
+ "tracks": [
+  {
+   "file": "radio/track-01.mp3",
+   "title": "As Colourful As Ever",
+   "artist": "Broke For Free",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "source_url": "https://archive.org/details/BrokeForFreeLayers"
+  },
+  {
+   "file": "radio/track-02.mp3",
+   "title": "Knock Knock",
+   "artist": "Broke For Free",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "source_url": "https://archive.org/details/BrokeForFreeLayers"
+  },
+  {
+   "file": "radio/track-03.mp3",
+   "title": "Murmur",
+   "artist": "Broke For Free",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "source_url": "https://archive.org/details/BrokeForFreeLayers"
+  },
+  {
+   "file": "radio/track-04.mp3",
+   "title": "Night Owl",
+   "artist": "Broke For Free",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "source_url": "https://archive.org/details/Directionless_EP-8295"
+  },
+  {
+   "file": "radio/track-05.mp3",
+   "title": "Day Bird",
+   "artist": "Broke For Free",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "source_url": "https://archive.org/details/Directionless_EP-8295"
+  },
+  {
+   "file": "radio/track-06.mp3",
+   "title": "Anything can happen",
+   "artist": "Humdrm",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "source_url": "https://archive.org/details/onmp115"
+  },
+  {
+   "file": "radio/track-07.mp3",
+   "title": "Yakoezi",
+   "artist": "Humdrm",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "source_url": "https://archive.org/details/onmp115"
+  },
+  {
+   "file": "radio/track-08.mp3",
+   "title": "Cerilanka",
+   "artist": "Brazilian Dub System",
+   "license": "CC BY 4.0",
+   "license_url": "http://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://archive.org/details/tranz011BrazilianDubSystem-JaneiroEp"
+  },
+  {
+   "file": "radio/track-09.mp3",
+   "title": "Longa Conquista",
+   "artist": "Brazilian Dub System",
+   "license": "CC BY 4.0",
+   "license_url": "http://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://archive.org/details/tranz011BrazilianDubSystem-JaneiroEp"
+  },
+  {
+   "file": "radio/track-10.mp3",
+   "title": "JammyMastor",
+   "artist": "Dubmastor",
+   "license": "CC BY 4.0",
+   "license_url": "http://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://archive.org/details/tranz017dubmastor-SegurandoAsPontas_826"
+  },
+  {
+   "file": "radio/track-11.mp3",
+   "title": "Timberline Dub",
+   "artist": "Mylar Man",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "source_url": "https://archive.org/details/buckram017"
+  },
+  {
+   "file": "radio/track-12.mp3",
+   "title": "Descent",
+   "artist": "Mylar Man",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "source_url": "https://archive.org/details/buckram017"
+  },
+  {
+   "file": "radio/track-13.mp3",
+   "title": "Night Caves",
+   "artist": "Lee Rosevere",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "source_url": "https://archive.org/details/MusicForPodcasts04"
+  },
+  {
+   "file": "radio/track-14.mp3",
+   "title": "How I Used To See The Stars",
+   "artist": "Lee Rosevere",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "source_url": "https://archive.org/details/MusicForPodcasts04"
+  },
+  {
+   "file": "radio/track-15.mp3",
+   "title": "Harbor",
+   "artist": "Kai Engel",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "source_url": "https://archive.org/details/KaiEngelTheRun"
+  },
+  {
+   "file": "radio/track-16.mp3",
+   "title": "Shade",
+   "artist": "Josh Woodward",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://archive.org/details/JoshWoodward-TheShadeFromOurTrees-NoVox"
+  },
+  {
+   "file": "radio/track-17.mp3",
+   "title": "Where I'm High",
+   "artist": "Loyalty Freak Music",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://archive.org/details/loyalty-freak-music-chill-for-real"
+  }
+ ]
+}
